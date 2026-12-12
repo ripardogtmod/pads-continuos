@@ -20,7 +20,7 @@ public class MainActivity extends Activity{
    if(cb!=null)cb.onReceiveValue(null);cb=c;
    Intent i=new Intent(Intent.ACTION_GET_CONTENT);i.addCategory(Intent.CATEGORY_OPENABLE);i.setType("*/*");
    i.putExtra(Intent.EXTRA_MIME_TYPES,new String[]{"audio/*","video/webm","video/mp4","application/ogg","application/octet-stream"});
-   try{startActivityForResult(Intent.createChooser(i,"Escolher áudio"),REQ)}catch(Exception e){cb=null;c.onReceiveValue(null);return false}
+   try{startActivityForResult(Intent.createChooser(i,"Escolher áudio"),REQ);}catch(Exception e){cb=null;c.onReceiveValue(null);return false;}
    return true;}});
   w.setBackgroundColor(0xFF0D0F18);
   w.loadUrl("https://appassets.androidplatform.net/assets/index.html");setContentView(w);}
